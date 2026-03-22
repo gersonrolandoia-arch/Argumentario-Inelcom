@@ -1,0 +1,152 @@
+/* ── DIAGNOSTIC PAGE · Variables y estilos compartidos entre flujos diagnósticos ── */
+
+/* ── Variables de layout y tema diagnóstico ── */
+:root {
+  color-scheme: dark;
+  --bg:      #0d1017;
+  --bg2:     #131720;
+  --surface: #1a1f2e;
+  --surface2:#212739;
+  --border:  rgba(255,255,255,.09);
+  --border2: rgba(255,255,255,.16);
+  --text:    #f0f2f8;
+  --text2:   #bcc1d6;
+  --text3:   #838aa0;
+  --ftth:        #9d6ff5;
+  --ftth-dim:    rgba(157,111,245,.14);
+  --ftth-border: rgba(157,111,245,.35);
+  --ftth-glow:   rgba(157,111,245,.22);
+  --green:   #2ecc71;  --green-bg: rgba(46,204,113,.12);
+  --red:     #f05252;  --red-bg:   rgba(240,82,82,.12);
+  --amber:   #f5a623;  --amber-bg: rgba(245,166,35,.12);
+  --teal:    #34d4c0;  --teal-bg:  rgba(52,212,192,.12);
+  --rose:    #fc7d92;
+  --header-h:  54px;
+  --sidebar-w: 296px;
+  --footer-h:  80px;
+}
+
+/* ── body diagnóstico ── */
+body { height:100vh; overflow:hidden; }
+
+/* ── btn-start · Neon CTA ── */
+.btn-start{
+  background:rgba(157,111,245,.13);
+  border:2px solid rgba(157,111,245,.65);
+  color:#ede9fe;
+  box-shadow:0 0 18px rgba(157,111,245,.32),0 0 36px rgba(157,111,245,.12),inset 0 1px 0 rgba(255,255,255,.08);
+  text-shadow:0 0 10px rgba(157,111,245,.65);
+  letter-spacing:.02em;
+}
+.btn-start:hover{
+  background:rgba(157,111,245,.22);
+  border-color:rgba(157,111,245,.95);
+  box-shadow:0 0 26px rgba(157,111,245,.52),0 0 52px rgba(157,111,245,.2),inset 0 1px 0 rgba(255,255,255,.12);
+  text-shadow:0 0 14px rgba(157,111,245,.9);
+  transform:translateY(-1px);
+}
+
+/* ════════════════════════════════════════════
+   RESPONSIVE — Páginas diagnósticas
+   ════════════════════════════════════════════ */
+
+/* ── Tablet (≤ 900px): sidebar más angosto ── */
+@media(max-width:900px){
+  :root{ --sidebar-w:220px; }
+  .step-scroll{ padding:22px 28px 16px; }
+}
+
+/* ── Mobile (≤ 768px): layout vertical ── */
+@media(max-width:768px){
+  body.page-diagnostic{ height:auto; overflow:auto; }
+
+  body.page-diagnostic .layout{
+    flex-direction:column;
+    height:auto;
+    min-height:100vh;
+  }
+
+  /* Sidebar se convierte en strip horizontal compacto arriba */
+  .sidebar{
+    width:100%;
+    max-height:90px;
+    border-right:none;
+    border-bottom:1px solid var(--border2);
+    flex-direction:row;
+    align-items:center;
+    overflow:hidden;
+  }
+  .sidebar-header{ padding:8px 14px; border-bottom:none; flex-shrink:0; }
+  .sidebar-empty{ padding:8px 14px; font-size:10px; }
+  .trail-list{ flex-direction:row; flex-wrap:nowrap; overflow-x:auto; padding:6px 8px; gap:4px; flex:1; }
+  .trail-item{ flex-shrink:0; max-width:160px; }
+  .sidebar-bottom{ display:none; }
+
+  /* Step area ocupa todo el ancho */
+  .step-area{ flex:none; width:100%; min-height:calc(100vh - var(--header-h) - 90px - var(--footer-h)); }
+  .step-scroll{ padding:16px 18px 12px; overflow:visible; flex:none; }
+  .step-content{ max-width:100%; gap:12px; }
+
+  /* Footer sticky en mobile */
+  .step-footer{
+    position:sticky;
+    bottom:0;
+    padding:10px 16px;
+    gap:8px;
+    min-height:64px;
+  }
+  .btn-ret{ position:static; height:36px; padding:0 12px; font-size:10px; order:-1; }
+  .btns-main{ flex-wrap:wrap; gap:8px; flex:1; }
+  .btn-action{ flex:1; min-width:110px; height:44px; font-size:13px; }
+  .btn-ok{ min-width:100%; }
+
+  /* Init screen en mobile */
+  .screen-init{ padding:20px 16px; justify-content:flex-start; padding-top:28px; }
+  .fields-grid{ grid-template-columns:1fr; }
+  .btn-start{ margin-top:20px; padding:13px; font-size:14px; }
+
+  /* Result y tipif */
+  .screen-result{ padding:20px 16px; }
+  .screen-tipif{ padding:20px 16px; }
+  .result-card{ padding:20px; }
+
+  /* Modal en mobile */
+  .modal{ max-width:100%; }
+
+  /* Header simplificado */
+  .h-tag{ display:none; }
+  .h-back{ padding:5px 10px; font-size:10px; }
+  .h-progress{ margin:0 6px; }
+}
+
+/* ── Mobile S (≤ 480px): ajustes adicionales ── */
+@media(max-width:480px){
+  .header{ padding:0 10px; gap:8px; }
+  .h-logo{ font-size:13px; }
+  .h-back{ padding:4px 8px; font-size:9px; }
+  .step-scroll{ padding:12px 14px 8px; }
+  .step-q{ font-size:17px; }
+  .step-hint{ font-size:11px; padding:10px 12px; }
+  .step-footer{ padding:8px 12px; gap:6px; min-height:58px; }
+  .btn-action{ height:40px; font-size:12px; }
+  .btn-ok{ min-width:100%; height:44px; }
+  .opciones{ gap:5px; }
+  .opcion-btn{ padding:10px 14px; }
+  .opcion-label{ font-size:13px; }
+  .tipif-card{ font-size:13px; }
+  .horario-grid{ grid-template-columns:1fr; }
+  .modal-overlay{ padding:12px; }
+  .modal-hdr{ padding:14px 16px 10px; }
+  .modal-body{ padding:14px 16px; }
+  .modal-ftr{ padding:10px 16px 14px; }
+  .sidebar{ max-height:72px; }
+  .trail-item{ max-width:130px; }
+}
+
+/* ── Mobile XS (≤ 360px) ── */
+@media(max-width:360px){
+  .h-logo{ font-size:12px; }
+  .step-q{ font-size:15px; }
+  .btn-action{ font-size:11px; }
+  .h-counter{ display:none; }
+}

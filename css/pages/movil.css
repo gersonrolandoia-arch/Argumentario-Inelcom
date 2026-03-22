@@ -1,0 +1,37 @@
+/* ── MOVIL · Estilos específicos del flow móvil ── */
+/* Color principal: --movil (#c26b9a) rosa. Neon style igual que violet pero en rosa. */
+
+/* ── Progress bar ── */
+.progress-fill { background: var(--movil, #c26b9a); }
+
+/* ── Tag del header ── */
+.h-tag {
+  background: rgba(194,107,154,.14);
+  border: 1px solid rgba(194,107,154,.35);
+  color: var(--movil, #c26b9a);
+}
+
+/* ── Botones de acción · Neon rosa ── */
+.btn-ok{background:rgba(194,107,154,.12);border:1px solid rgba(194,107,154,.62);color:#f0b8d0;box-shadow:0 0 14px rgba(194,107,154,.28),inset 0 1px 0 rgba(255,255,255,.07);text-shadow:0 0 8px rgba(194,107,154,.6);}
+.btn-ok:hover{background:rgba(194,107,154,.2);border-color:rgba(194,107,154,.9);box-shadow:0 0 22px rgba(194,107,154,.5),0 0 44px rgba(194,107,154,.18),inset 0 1px 0 rgba(255,255,255,.1);text-shadow:0 0 12px rgba(194,107,154,.9);transform:translateY(-1px);}
+
+.btn-start{background:rgba(194,107,154,.13);border:2px solid rgba(194,107,154,.65);color:#fce7f3;box-shadow:0 0 18px rgba(194,107,154,.32),0 0 36px rgba(194,107,154,.12),inset 0 1px 0 rgba(255,255,255,.08);text-shadow:0 0 10px rgba(194,107,154,.65);}
+.btn-start:hover{background:rgba(194,107,154,.22);border-color:rgba(194,107,154,.95);box-shadow:0 0 26px rgba(194,107,154,.52),0 0 52px rgba(194,107,154,.2),inset 0 1px 0 rgba(255,255,255,.12);text-shadow:0 0 14px rgba(194,107,154,.9);transform:translateY(-1px);}
+
+.btn-mconfirm{background:rgba(194,107,154,.12);border:1px solid rgba(194,107,154,.62);color:#f0b8d0;box-shadow:0 0 14px rgba(194,107,154,.28),inset 0 1px 0 rgba(255,255,255,.07);text-shadow:0 0 8px rgba(194,107,154,.6);}
+.btn-mconfirm:hover{background:rgba(194,107,154,.22);border-color:rgba(194,107,154,.9);box-shadow:0 0 22px rgba(194,107,154,.5),0 0 44px rgba(194,107,154,.18);text-shadow:0 0 12px rgba(194,107,154,.9);}
+
+.btn-result.primary{background:rgba(194,107,154,.12);border:1px solid rgba(194,107,154,.6);color:#f0b8d0;box-shadow:0 0 12px rgba(194,107,154,.28),inset 0 1px 0 rgba(255,255,255,.07);text-shadow:0 0 8px rgba(194,107,154,.6);}
+.btn-result.primary:hover{background:rgba(194,107,154,.2);border-color:rgba(194,107,154,.88);box-shadow:0 0 20px rgba(194,107,154,.48),0 0 40px rgba(194,107,154,.16);text-shadow:0 0 12px rgba(194,107,154,.9);}
+
+.btn-como{background:rgba(194,107,154,.08);border:1px solid rgba(194,107,154,.4);color:#f0b8d0;box-shadow:0 0 8px rgba(194,107,154,.18);text-shadow:0 0 6px rgba(194,107,154,.45);}
+.btn-como:hover{border-color:rgba(194,107,154,.75);background:rgba(194,107,154,.15);box-shadow:0 0 14px rgba(194,107,154,.35);text-shadow:0 0 10px rgba(194,107,154,.8);}
+
+.btn-nueva{background:rgba(194,107,154,.06);border:1px solid rgba(194,107,154,.28);color:#e8a8c4;box-shadow:0 0 6px rgba(194,107,154,.1);}
+.btn-nueva:hover{background:rgba(194,107,154,.12);border-color:rgba(194,107,154,.55);color:#f0b8d0;box-shadow:0 0 12px rgba(194,107,154,.22);}
+
+/* ── Speech button hover ── */
+.btn-speech:hover{border-color:rgba(194,107,154,.6);color:var(--movil);background:rgba(194,107,154,.1);}
+
+/* ── Focus inputs ── */
+.field input:focus,.field select:focus{border-color:rgba(194,107,154,.5);box-shadow:0 0 0 3px rgba(194,107,154,.12);}

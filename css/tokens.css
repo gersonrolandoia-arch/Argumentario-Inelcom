@@ -1,0 +1,28 @@
+/* ── TOKENS · Variables CSS globales ── */
+
+/* Usados en index.html */
+:root {
+  --bg:      #07080d;
+  --bg2:     #0c0e16;
+  --surface: #11141e;
+  --surface2:#171b28;
+  --surface3:#1e2333;
+  --border:  rgba(255,255,255,.06);
+  --border2: rgba(255,255,255,.11);
+  --border3: rgba(255,255,255,.18);
+  --text:    #f0f2fa;
+  --text2:   #c4c8dc;
+  --text3:   #7c82a0;
+
+  --ftth:      #9d6fff; --ftth-dim: rgba(157,111,255,.13); --ftth-b: rgba(157,111,255,.35); --ftth-glow: rgba(157,111,255,.22);
+  --mfe:       #c05a5a; --mfe-dim:  rgba(192,90,90,.12);   --mfe-b:  rgba(192,90,90,.3);
+  --movil:     #c26b9a; --movil-dim:rgba(194,107,154,.12); --movil-b:rgba(194,107,154,.3);
+  --voz:       #4a9ebe; --voz-dim:  rgba(74,158,190,.12);  --voz-b:  rgba(74,158,190,.3);
+  --green:  #34d399; --green-bg: rgba(52,211,153,.1);  --green-b: rgba(52,211,153,.35);
+  --red:    #f87171; --red-bg:   rgba(248,113,113,.1); --red-b:   rgba(248,113,113,.35);
+  --amber:  #fbbf24; --amber-bg: rgba(251,191,36,.1);  --amber-b: rgba(251,191,36,.35);
+  --teal:   #22d3ee;
+  --mono:  'JetBrains Mono', monospace;
+  --sans:  'DM Sans', sans-serif;
+  --display:'Syne', sans-serif;
+}

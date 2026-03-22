@@ -1,0 +1,41 @@
+/* ── ANIMATIONS · @keyframes y clases de animación ── */
+
+/* Usada en index.html: hero y categorías */
+@keyframes up {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Usada en páginas de diagnóstico: step-content, trail-item, result-card, tipif-card, speech-output, modal */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Usada en .spinner */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Usada en .alerta-fija */
+@keyframes alertaPulse {
+  0%,100% { box-shadow: 0 0 18px rgba(240,82,82,.18), inset 0 0 30px rgba(240,82,82,.04); }
+  50%      { box-shadow: 0 0 28px rgba(240,82,82,.32), inset 0 0 30px rgba(240,82,82,.08); }
+}
+
+/* Usada en .alerta-fija-title::before */
+@keyframes dotBlink {
+  0%,100% { opacity: 1; }
+  50%      { opacity: .3; }
+}
+
+/* Usada en la referencia de luces del router (ftth-nosincroniza) */
+@keyframes parpadea {
+  0%,100% { opacity: 1; }
+  50%      { opacity: .1; }
+}

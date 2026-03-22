@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INELCOM · FTTH No navega</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/pages/diagnostic.css">
+
+</head>
+<body class="page-diagnostic">
+
+<header class="header">
+  <a href="index.html" class="h-back">← Volver</a>
+  <div class="h-sep"></div>
+  <span class="h-logo">INELCOM</span>
+  <span class="h-title hidden" id="h-client-name"></span>
+  <span class="h-tag">FTTH · No navega</span>
+  <div class="h-progress">
+    <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+    <span class="h-counter" id="step-counter">—</span>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <span class="sidebar-label">Recorrido del diagnóstico</span>
+      <span class="sidebar-count" id="sidebar-count">0</span>
+    </div>
+    <div class="sidebar-empty" id="sidebar-empty">Los pasos respondidos<br>aparecerán aquí.</div>
+    <div class="trail-list hidden" id="trail-list"></div>
+    <div class="sidebar-bottom">
+      <div class="sidebar-timer">
+        <span class="timer-label">Tiempo en llamada</span>
+        <span class="timer-val" id="call-timer">00:00</span>
+      </div>
+      <div class="sidebar-client hidden" id="sidebar-client">
+        <div class="client-row"><span class="client-label">CIF</span><span class="client-val" id="sc-cif">—</span></div>
+        <div class="client-row"><span class="client-label">Cliente</span><span class="client-val" id="sc-nombre">—</span></div>
+        <div class="client-row"><span class="client-label">Línea</span><span class="client-val" id="sc-linea">—</span></div>
+      </div>
+      <div class="sidebar-tools">
+        <span class="tools-label">Herramientas rápidas</span>
+        <div class="tools-grid">
+          <a href="#" class="tool-btn" onclick="return false">
+            <span class="tool-btn-icon">🔧</span><span class="tool-btn-label">Magia</span>
+          </a>
+          <a href="#" class="tool-btn" onclick="return false">
+            <span class="tool-btn-icon">🗺️</span><span class="tool-btn-label">Arte</span>
+          </a>
+          <a href="#" class="tool-btn" onclick="return false">
+            <span class="tool-btn-icon">📡</span><span class="tool-btn-label">HDM</span>
+          </a>
+          <a href="#" class="tool-btn" onclick="return false">
+            <span class="tool-btn-icon">📋</span><span class="tool-btn-label">SAM</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="step-area" id="step-area">
+    <div class="screen-init" id="screen-init">
+      <h1 class="init-title">FTTH · No navega</h1>
+      <p class="init-sub">Introduce los datos del cliente para comenzar el diagnóstico guiado.</p>
+      <div class="fields-grid" style="max-width:480px">
+        <div class="field" id="f-cif">
+          <label>CIF empresa *</label>
+          <input type="text" id="cif" placeholder="B47351879">
+          <span class="error-msg">Campo obligatorio</span>
+        </div>
+        <div class="field" id="f-nombre">
+          <label>Nombre / empresa *</label>
+          <input type="text" id="nombre" placeholder="Empresa S.L.">
+          <span class="error-msg">Campo obligatorio</span>
+        </div>
+        <div class="field" id="f-linea" style="grid-column:1/-1">
+          <label>Línea FTTH afectada *</label>
+          <input type="text" id="linea" placeholder="912 345 678">
+          <span class="error-msg">Campo obligatorio</span>
+        </div>
+      </div>
+      <button class="btn-start" onclick="iniciarArbol()">Iniciar diagnóstico →</button>
+    </div>
+
+    <div class="screen-step hidden" id="screen-step">
+      <div class="step-scroll" id="step-scroll">
+        <div class="step-content" id="step-content"></div>
+      </div>
+      <div class="step-footer" id="step-footer"></div>
+    </div>
+
+    <div class="screen-result hidden" id="screen-result"></div>
+    <div class="screen-tipif hidden" id="screen-tipif"></div>
+  </main>
+</div>
+
+<div class="modal-overlay hidden" id="modal-sam">
+  <div class="modal">
+    <div class="modal-hdr">
+      <div class="modal-tag">APERTURA SAM</div>
+      <div class="modal-title">Datos de contacto del cliente</div>
+      <div class="modal-sub">El técnico se desplazará en el rango de disponibilidad indicado</div>
+    </div>
+    <div class="modal-body">
+      <div class="field" id="f-tel">
+        <label>Teléfono de contacto del cliente *</label>
+        <input type="tel" id="tel-contacto" placeholder="912 345 678">
+        <span class="error-msg">Campo obligatorio</span>
+      </div>
+      <div class="field">
+        <label style="display:flex;align-items:center;gap:8px;cursor:pointer">
+          <input type="checkbox" id="toggle-horario" onchange="toggleHorario(this.checked)" style="width:14px;height:14px;accent-color:var(--ftth);cursor:pointer">
+          Añadir rango de disponibilidad <span style="color:var(--text3);font-size:10px">(opcional)</span>
+        </label>
+      </div>
+      <div id="horario-fields" class="hidden">
+        <div class="horario-grid">
+          <div class="field"><label>Disponible desde</label><input type="time" id="hora-desde" value="09:00"></div>
+          <div class="field"><label>Disponible hasta</label><input type="time" id="hora-hasta" value="14:00"></div>
+        </div>
+      </div>
+    </div>
+    <div class="modal-ftr">
+      <button class="btn-mcancel" onclick="cerrarModal()">Cancelar</button>
+      <button class="btn-mconfirm" onclick="confirmarSAM()">Confirmar y generar →</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/core/state.js"></script>
+<script src="js/core/api.js"></script>
+<script src="js/core/utils.js"></script>
+<script src="js/flows/ftth-nonavega.js"></script>
+</body>
+</html>

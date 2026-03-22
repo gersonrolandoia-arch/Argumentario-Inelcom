@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INELCOM · Argumentario Digital</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/pages/index.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="hdr">
+  <div class="hdr-left">
+    <span class="hdr-logo">INEL<b>COM</b></span>
+    <div class="hdr-sep"></div>
+    <span class="hdr-sub">argumentario v1.0</span>
+  </div>
+  <div class="hdr-center" title="Hora oficial · España (Europe/Madrid)">
+    <span class="hdr-es-flag" aria-hidden="true">🇪🇸</span>
+    <span class="hdr-clock" id="hdr-clock">00:00:00</span>
+    <span class="hdr-es-tz">España</span>
+  </div>
+  <div class="hdr-right">
+    <button type="button" class="hdr-feedback-btn" id="open-feedback" aria-haspopup="dialog" aria-controls="modal-feedback">Deja tu comentario</button>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="hero-eye"><span>Centro de soporte</span><span class="hero-eye-sep" aria-hidden="true">·</span><span>Movistar Empresas</span></p>
+      <h1 class="hero-h1"><span class="hero-h1-line">Argumentario</span><span class="hero-h1-line hero-h1-line--accent"><em>INELCOM</em></span></h1>
+      <p class="hero-p">Automatiza tipificaciones y genera speech técnico en <strong>tiempo real </strong>alineado al flujo.
+         <strong>Reduce</strong> tiempos de resolución y elimina errores operativos.</p>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-n">2</span><span class="stat-l">Flujos activos</span></div>
+      <div class="stat"><span class="stat-n">15+</span><span class="stat-l">Pasos / árbol</span></div>
+      <div class="stat"><span class="stat-n">AI</span><span class="stat-l">Speech + tipif.</span></div>
+    </div>
+  </section>
+
+  <!-- COLUMNA PRINCIPAL -->
+  <main class="main-col">
+
+    <!-- HERRAMIENTAS RÁPIDAS -->
+    <p class="section-label">Accesos rápidos · Plataformas Telco</p>
+    <div class="tools-wrap" id="tools-wrap">
+      <div class="tools-grid tools-grid--visible">
+      <a href="https://csdmail.inelcom.es/" target="_blank" rel="noopener noreferrer" class="tool-card" style="--c:#34d399" title="Webmail corporativo (Zentyal)">
+        <span class="tool-icon tool-icon--csdmail" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="10" fill="none" stroke="#f8fafc" stroke-width="1.5"/>
+            <circle cx="12" cy="12" r="7.2" fill="#22c55e"/>
+            <circle cx="12" cy="12" r="2.8" fill="#f8fafc"/>
+          </svg>
+        </span>
+        <span class="tool-name">CSDMAIL</span>
+        <span class="tool-desc">Correo web corporativo · Zentyal</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      <a href="https://t3.telefonica.es/gest-homeManage" target="_blank" rel="noopener noreferrer" class="tool-card" style="--c:#38bdf8">
+        <span class="tool-icon tool-icon--telco" aria-hidden="true">
+          <svg viewBox="0 0 64 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" preserveAspectRatio="xMinYMid meet">
+            <text x="0" y="12.5" font-family="'Segoe UI',system-ui,sans-serif" font-size="8.5" font-weight="600" fill="#7dd3fc" letter-spacing="-0.02em">Telco 3.0</text>
+            <g transform="translate(44,0.5)">
+              <path d="M4 14c-2-4 0-10 4-12 3 2 5 7 3 11-2 3-5 4-7 1z" fill="#7dd3fc"/>
+              <path d="M6 2c4 1 8 5 8 10 0 3-2 5-5 4C5 14 4 8 6 2z" fill="#5ebff7" opacity=".95"/>
+            </g>
+          </svg>
+        </span>
+        <span class="tool-name">Telco T3</span>
+        <span class="tool-desc">Acceso principal a todas las aplicaciones</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      <a href="https://arte-b2b.trustportal.net/" target="_blank" rel="noopener noreferrer" class="tool-card" style="--c:#019DF4">
+        <span class="tool-icon tool-icon--arte" aria-hidden="true">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <circle cx="6" cy="6" r="2.35" fill="#019DF4"/>
+            <circle cx="12" cy="6" r="2.35" fill="#019DF4"/>
+            <circle cx="18" cy="6" r="2.35" fill="#019DF4"/>
+            <circle cx="12" cy="11.5" r="2.35" fill="#019DF4"/>
+            <circle cx="12" cy="17" r="2.35" fill="#019DF4"/>
+          </svg>
+        </span>
+        <span class="tool-name">Arte B2B</span>
+        <span class="tool-desc">Ficha cliente · SAM · Órdenes · Visor</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      <a href="https://inti.es.telefonica/" target="_blank" rel="noopener noreferrer" class="tool-card" style="--c:#34d399">
+        <span class="tool-icon">📦</span>
+        <span class="tool-name">INTI</span>
+        <span class="tool-desc">Productos y servicios contratados</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      <a href="https://hdm.sdr.tesa/hdm_user/" target="_blank" rel="noopener noreferrer" class="tool-card" style="--c:#22d3ee">
+        <span class="tool-icon">🔧</span>
+        <span class="tool-name">HDM</span>
+        <span class="tool-desc">Pruebas conectividad · voz · diagnóstico</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      <a href="https://lvigia.es.telefonica/" target="_blank" rel="noopener noreferrer" class="tool-card" style="--c:#c26b9a">
+        <span class="tool-icon">📡</span>
+        <span class="tool-name">L-Vigía</span>
+        <span class="tool-desc">Cobertura móvil · antenas · estado red</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      <a href="https://ciberun.es.telefonica/ciberun/acceso.asp" target="_blank" rel="noopener noreferrer" class="tool-card" style="--c:#fbbf24">
+        <span class="tool-icon">🛡️</span>
+        <span class="tool-name">CIBERUN</span>
+        <span class="tool-desc">Seguridad · acceso gestión</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      <a href="https://lb.es.telefonica/pt/planta" target="_blank" rel="noopener noreferrer" class="tool-card" style="--c:#a78bfa">
+        <span class="tool-icon">🗺️</span>
+        <span class="tool-name">LOGOS</span>
+        <span class="tool-desc">Planta · infraestructura red</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      <a href="https://inostrum.inelcom.com/" target="_blank" rel="noopener noreferrer" class="tool-card tool-card--inostrum">
+        <span class="tool-icon tool-icon--inostrum" aria-hidden="true">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="7" r="5" fill="#2563eb"/>
+            <circle cx="12" cy="7" r="2.2" fill="#e0e7ff" opacity=".35"/>
+            <rect x="7.5" y="11.5" width="9" height="10" rx="1.4" fill="#1d4ed8"/>
+            <rect x="9" y="13.2" width="6" height="1.1" rx="0.3" fill="#f8fafc" opacity=".9"/>
+            <rect x="9" y="15.4" width="6" height="1.1" rx="0.3" fill="#f8fafc" opacity=".9"/>
+            <rect x="9" y="17.6" width="6" height="1.1" rx="0.3" fill="#f8fafc" opacity=".9"/>
+          </svg>
+        </span>
+        <span class="tool-name">Inostrum</span>
+        <span class="tool-desc">Argumentario clásico · notas internas · histórico</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      <a href="https://edomus.tesa/HECO/" target="_blank" rel="noopener noreferrer" class="tool-card tool-card--mfe">
+        <span class="tool-icon">🏢</span>
+        <span class="tool-name">HECO</span>
+        <span class="tool-desc">Portal HECO</span>
+        <span class="tool-arrow">→</span>
+      </a>
+      </div>
+
+      <div class="tools-grid tools-grid--extra" id="tools-extra">
+        
+
+        <p class="section-label section-label--nested" style="grid-column:1/-1;margin-top:4px;">MFE · Enlaces directos</p>
+
+        <a href="https://gema.es.telefonica/" target="_blank" rel="noopener noreferrer" class="tool-card tool-card--mfe">
+          <span class="tool-icon">📊</span>
+          <span class="tool-name">GEMA</span>
+          <span class="tool-desc">Portal GEMA</span>
+          <span class="tool-arrow">→</span>
+        </a>
+        <a href="https://gestope2.tesa/mfe/" target="_blank" rel="noopener noreferrer" class="tool-card tool-card--mfe">
+          <span class="tool-icon">⚙️</span>
+          <span class="tool-name">Gestope2 MFE</span>
+          <span class="tool-desc">Gestión operativa MFE</span>
+          <span class="tool-arrow">→</span>
+        </a>
+        <a href="https://indicogpt.ctic/telefonica/web/pvc/" target="_blank" rel="noopener noreferrer" class="tool-card tool-card--mfe">
+          <span class="tool-icon">🤖</span>
+          <span class="tool-name">IndicoGPT</span>
+          <span class="tool-desc">PVC · asistente</span>
+          <span class="tool-arrow">→</span>
+        </a>
+        
+        <a href="https://fusiondigital2.movistar.es/" target="_blank" rel="noopener noreferrer" class="tool-card tool-card--mfe">
+          <span class="tool-icon">🌐</span>
+          <span class="tool-name">Fusión Digital 2</span>
+          <span class="tool-desc">Portal Fusión Digital</span>
+          <span class="tool-arrow">→</span>
+        </a>
+        <a href="https://fusiondigital.cds.es.telefonica/web/intranet/accesoIntranet" target="_blank" rel="noopener noreferrer" class="tool-card tool-card--mfe">
+          <span class="tool-icon">🔐</span>
+          <span class="tool-name">Fusión intranet</span>
+          <span class="tool-desc">Acceso intranet corporativa</span>
+          <span class="tool-arrow">→</span>
+        </a>
+      </div>
+
+      <button type="button" class="tools-more-btn" id="tools-toggle" aria-expanded="false" aria-controls="tools-extra">
+        <span class="tools-more-icon" aria-hidden="true">+</span>
+        <span class="tools-more-label">Ver más enlaces</span>
+      </button>
+    </div>
+
+    <!-- FTTH -->
+    <div class="cat">
+      <div class="cat-hdr">
+        <span class="cat-dot" style="background:var(--ftth);box-shadow:0 0 8px var(--ftth)"></span>
+        <span class="cat-nm">FTTH · Atención ATEMP</span>
+        <span class="cat-badge b-ftth">Internet · Voz IP · TV · Movistar+</span>
+        <span class="cat-cnt">6 flujos</span>
+      </div>
+      <div class="cards">
+        <a href="ftth-nosincroniza.html" class="card ready c-ftth">
+          <div class="card-head"><span class="card-tag t-ftth">FTTH</span><span class="dot dot-on"></span></div>
+          <div class="card-body">
+            <div class="card-title">NO SINCRONIZA</div>
+            <div class="card-meta">ONT · GPON/OLT · Reset HGU </div>
+          </div>
+          <div class="card-foot"><span class="card-steps">15 pasos</span><span class="card-arr">→</span></div>
+        </a>
+        <a href="ftth-nonavega.html" class="card ready c-ftth">
+          <div class="card-head"><span class="card-tag t-ftth">FTTH</span><span class="dot dot-on"></span></div>
+          <div class="card-body">
+            <div class="card-title">NO NAVEGA</div>
+            <div class="card-meta">ping - equipos externos</div>
+          </div>
+          <div class="card-foot"><span class="card-steps">20+ pasos</span><span class="card-arr">→</span></div>
+        </a>
+        <div class="card wip c-ftth">
+          <div class="card-head"><span class="card-tag t-ftth">FTTH</span></div>
+          <div class="card-body"><div class="card-title">SIN LINEA DE VOZ</div><div class="card-meta">no emite - no recibe</div></div>
+          <div class="card-foot"><span class="wip-lbl">Próximamente</span></div>
+        </div>
+        <div class="card wip c-ftth">
+          <div class="card-head"><span class="card-tag t-ftth">FTTH</span></div>
+          <div class="card-body"><div class="card-title">CORTES</div><div class="card-meta">cortes frecuentes · inestabilidad</div></div>
+          <div class="card-foot"><span class="wip-lbl">Próximamente</span></div>
+        </div>
+        <div class="card wip c-ftth">
+          <div class="card-head"><span class="card-tag t-ftth">FTTH</span></div>
+          <div class="card-body"><div class="card-title">MOVISTAR TV </div><div class="card-meta">canales - netflix - mando averiado</div></div>
+          <div class="card-foot"><span class="wip-lbl">Próximamente</span></div>
+        </div>
+        <div class="card wip c-ftth">
+          <div class="card-head"><span class="card-tag t-ftth">FTTH</span></div>
+          <div class="card-body"><div class="card-title">NO NAVEGA WIFI</div><div class="card-meta">Cobertura · canal · banda 2.4 / 5 GHz</div></div>
+          <div class="card-foot"><span class="wip-lbl">Próximamente</span></div>
+        </div>
+      </div>
+    </div>
+    <!-- MÓVIL -->
+    <div class="cat">
+      <div class="cat-hdr">
+        <span class="cat-dot" style="background:var(--movil);box-shadow:0 0 8px var(--movil)"></span>
+        <span class="cat-nm">Móvil · Empresa</span>
+        <span class="cat-badge b-movil">Cobertura · Datos · Voz</span>
+        <span class="cat-cnt">4 flujos</span>
+      </div>
+      <div class="cards">
+        <a href="movil-sinvoz.html" class="card ready c-movil"><div class="card-head"><span class="card-tag t-movil">MÓVIL</span><span class="dot dot-on"></span></div><div class="card-body"><div class="card-title">PROBLEMAS DE VOZ</div><div class="card-meta">no emite - no recibe · VoLTE · desvíos</div></div><div class="card-foot"><span class="card-steps">15+ pasos</span><span class="card-arr">→</span></div></a>
+        <div class="card wip c-movil"><div class="card-head"><span class="card-tag t-movil">MÓVIL</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">SIN COBERTURA</div><div class="card-meta">Red · SIM · configuración APN</div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-movil"><div class="card-head"><span class="card-tag t-movil">MÓVIL</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">NO NAVEGA - LENTITUD</div><div class="card-meta">APN · consumo · restricciones tarifa</div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-movil"><div class="card-head"><span class="card-tag t-movil">MÓVIL</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">ROAMING INTERNACIONAL</div><div class="card-meta">Activación · tarifas · zonas </div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-movil"><div class="card-head"><span class="card-tag t-movil">MÓVIL</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">MENSAJES</div><div class="card-meta">no recibe - no envia </div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-movil"><div class="card-head"><span class="card-tag t-movil">MÓVIL</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">SMARTWATCH</div><div class="card-meta">apple watch - galaxy watch -  wears OS </div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+      </div>
+    </div>
+
+    <!-- MFE -->
+    <div class="cat">
+      <div class="cat-hdr">
+        <span class="cat-dot" style="background:var(--mfe);box-shadow:0 0 8px var(--mfe)"></span>
+        <span class="cat-nm">MFE · Movistar Fusión Empresas</span>
+        <span class="cat-badge b-mfe">Conectividad + Centralita</span>
+        <span class="cat-cnt">4 flujos</span>
+      </div>
+      <div class="cards">
+        <div class="card wip c-mfe"><div class="card-head"><span class="card-tag t-mfe">MFE</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">SIN CONECTIVIDAD</div><div class="card-meta">wi fi - sin datos  </div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-mfe"><div class="card-head"><span class="card-tag t-mfe">MFE</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">PROBLEMA DE VOZ </div><div class="card-meta">extensiones - perfil - terminales</div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-mfe"><div class="card-head"><span class="card-tag t-mfe">MFE</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">CONFIGURACIONES </div><div class="card-meta">Locuciones - Operadora automatica - GS</div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-mfe"><div class="card-head"><span class="card-tag t-mfe">MFE</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">WEBEX</div><div class="card-meta">configuraciones - importar contactos </div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-mfe"><div class="card-head"><span class="card-tag t-mfe">MFE</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">TERMINALES</div><div class="card-meta">Problemas fisicos - configuraciones </div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-mfe"><div class="card-head"><span class="card-tag t-mfe">MFE</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">CONFIGURACIONES AVANZADAS</div><div class="card-meta">INDICO</div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+      </div>
+    </div>
+
+    
+
+    <!-- CIRCUITOS ESPECIALES -->
+    <div class="cat">
+      <div class="cat-hdr">
+        <span class="cat-dot" style="background:var(--voz);box-shadow:0 0 8px var(--voz)"></span>
+        <span class="cat-nm">CIRCUITOS ESPECIALES  </span>
+        <span class="cat-badge b-voz">CEX</span>
+        <span class="cat-cnt">3 flujos</span>
+      </div>
+      <div class="cards">
+        <div class="card wip c-voz"><div class="card-head"><span class="card-tag t-voz">CEX</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">MACROLAN</div><div class="card-meta">Línea fija · tono · central · provisión</div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-voz"><div class="card-head"><span class="card-tag t-voz">CEX </span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">CENTREX IP</div><div class="card-meta">Extensiones · desvíos · configuración</div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+        <div class="card wip c-voz"><div class="card-head"><span class="card-tag t-voz">CEX</span><span class="dot dot-off"></span></div><div class="card-body"><div class="card-title">METROLAN</div><div class="card-meta">Cortes · eco · latencia · códec</div></div><div class="card-foot"><span class="wip-lbl">Próximamente</span></div></div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span class="ftr-t">INELCOM · Argumentario  v1.0 · 2026</span>
+      <span class ="ftr-t">Creado por Gerson herrera, todos los derechos reservados</span>
+      <span class="ftr-t" id="ftr-url">—</span>
+    </footer>
+  </main>
+
+  <!-- SIDEBAR DERECHA -->
+  <aside class="sidebar-right">
+
+    <!-- NOTAS INTERNAS -->
+    <div class="panel">
+      <div class="panel-hdr">
+        <span class="panel-icon">📌</span>
+        <span class="panel-title">Notas internas</span>
+        <span class="panel-badge">3 nuevas</span>
+      </div>
+      <div class="panel-body">
+
+        <div class="nota-item nota-urgente">
+          <div class="nota-fecha">18 MAR 2026</div>
+          <div class="nota-titulo">Apagado Smart TV Legacies</div>
+          <div class="nota-resumen">Procedimiento actualizado para gestión de Smart TV en equipos legacy. Ver archivo adjunto.</div>
+          <button class="nota-expand" onclick="toggleNota(this)">▸ Ver más</button>
+          <div class="nota-full">Clientes con Smart TV en contratos legacies pueden experimentar pérdida del servicio. Consultar el archivo adjunto <em>image001.jpg</em> para el árbol de actuación. No generar SAM hasta verificar si el equipo aplica al listado de afectados.</div>
+        </div>
+
+        <div class="nota-item nota-alerta">
+          <div class="nota-fecha">17 MAR 2026</div>
+          <div class="nota-titulo">🌍 Roaming — Conflicto Israel / Irán / USA</div>
+          <div class="nota-resumen">Suspensión de datos en 14 países. Voz y SMS sin incidencias. Irán y Siria sin tráfico de ningún tipo.</div>
+          <button class="nota-expand" onclick="toggleNota(this)">▸ Ver más</button>
+          <div class="nota-full">
+            <strong style="color:var(--red)">Países afectados (datos suspendidos):</strong><br>
+            🔴 Irán — sin tráfico de ningún tipo<br>
+            🔴 Siria — sin tráfico de ningún tipo<br>
+            🟠 Bahréin — cortes intermitentes<br>
+            🟠 Jordania — sin datos desde 12 marzo<br>
+            🟠 Kuwait — sin datos desde 11 marzo<br>
+            🟠 Líbano — cortes intermitentes<br>
+            🟠 Omán — sin datos desde 8 marzo<br>
+            🟠 Qatar — sin datos últimos días<br><br>
+            <strong>Instrucción operativa:</strong> Sin informar al cliente del análisis interno, comunicar que "la situación es inestable y no podemos garantizar disponibilidad del servicio".<br><br>
+            <strong>Alternativa Roaming Satelital:</strong> THURAYA — requiere terminal satelital propio del cliente con SIM Movistar.
+          </div>
+        </div>
+
+        <div class="nota-item nota-info">
+          <div class="nota-fecha">06 MAR 2026</div>
+          <div class="nota-titulo">📞 Llamadas Molestas</div>
+          <div class="nota-resumen">Argumentario actualizado para gestión de llamadas molestas. Ver PDF adjunto.</div>
+          <button class="nota-expand" onclick="toggleNota(this)">▸ Ver más</button>
+          <div class="nota-full">Consultar el archivo <em>Argumentario Llamadas Molestas (002).pdf</em> para el procedimiento completo de gestión. Aplica para todas las categorías de atención.</div>
+        </div>
+
+        <div class="nota-item nota-info">
+          <div class="nota-fecha">04 MAR 2026</div>
+          <div class="nota-titulo">📡 Caronte vs Estudio Previo a Caronte</div>
+          <div class="nota-resumen">Diferencias operativas entre solicitar Caronte y Estudio Previo. Aplica ATEMP, MFE, Móviles.</div>
+          <button class="nota-expand" onclick="toggleNota(this)">▸ Ver más</button>
+          <div class="nota-full">
+            <strong style="color:var(--teal)">ESTUDIO PREVIO A CARONTE:</strong> Solicita estudio de cobertura. Se tramita e-grim con codificación: Tipo Reclamación / Red GSM / Presentación "Revisión cobertura para caronte". Requiere CIF cliente Movistar. Siempre escalar a Centro técnico.<br><br>
+            <strong style="color:var(--ftth)">SOLICITAR CARONTE:</strong> Solicita ampliación de cobertura. No genera egrim. Se tramita desde Comercial solo si hay Estudio Previo finalizado.
+          </div>
+        </div>
+
+        <div class="nota-item nota-info">
+          <div class="nota-fecha">12 FEB 2026</div>
+          <div class="nota-titulo">📶 Servicio Móvil RED 214 40</div>
+          <div class="nota-resumen">Red en pruebas para Emergencias. Aplica ATEMP, MFE, Móviles Empresas, Corporativos.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- EQUIPOS HGU -->
+    <div class="panel">
+      <div class="panel-hdr">
+        <span class="panel-icon">📡</span>
+        <span class="panel-title">Equipos integrados · HGU</span>
+        <span class="panel-badge new">9 modelos</span>
+      </div>
+      <div class="panel-body panel-body--equipos">
+        <div class="equipo-item">
+          <div class="equipo-img">🔵</div>
+          <div class="equipo-info">
+            <div class="equipo-nombre">HUAWEI HG8141W</div>
+            <div class="equipo-sace">SACE: 2853</div>
+          </div>
+          <span class="equipo-tipo">HGU</span>
+        </div>
+        <div class="equipo-item">
+          <div class="equipo-img">⬛</div>
+          <div class="equipo-info">
+            <div class="equipo-nombre">MITRASTAR GPT-2541GNAC</div>
+            <div class="equipo-sace">SACE: 2846</div>
+          </div>
+          <span class="equipo-tipo">HGU</span>
+        </div>
+        <div class="equipo-item">
+          <div class="equipo-img">⬜</div>
+          <div class="equipo-info">
+            <div class="equipo-nombre">ASKEY RTF3505VW</div>
+            <div class="equipo-sace">SACE: 2847</div>
+          </div>
+          <span class="equipo-tipo">HGU</span>
+        </div>
+        <div class="equipo-item">
+          <div class="equipo-img">⬜</div>
+          <div class="equipo-info">
+            <div class="equipo-nombre">ASKEY RTF8115VW</div>
+            <div class="equipo-sace">SACE: 2872</div>
+          </div>
+          <span class="equipo-tipo">HGU</span>
+        </div>
+        <div class="equipo-item">
+          <div class="equipo-img">🔷</div>
+          <div class="equipo-info">
+            <div class="equipo-nombre">MITRASTAR 2741-GNAC</div>
+            <div class="equipo-sace">SACE: 2871</div>
+          </div>
+          <span class="equipo-tipo">HGU</span>
+        </div>
+        <div class="equipo-item">
+          <div class="equipo-img">✨</div>
+          <div class="equipo-info">
+            <div class="equipo-nombre">Askey RTF8225VW</div>
+            <div class="equipo-sace">Smart WiFi 6</div>
+          </div>
+          <span class="equipo-tipo wifi6">WiFi 6</span>
+        </div>
+        <div class="equipo-item">
+          <div class="equipo-img">✨</div>
+          <div class="equipo-info">
+            <div class="equipo-nombre">Mitrastar GPT-2742GX4X5 v6</div>
+            <div class="equipo-sace">Smart WiFi 6</div>
+          </div>
+          <span class="equipo-tipo wifi6">WiFi 6</span>
+        </div>
+        <div class="equipo-item">
+          <div class="equipo-img">✨</div>
+          <div class="equipo-info">
+            <div class="equipo-nombre">Mitrastar GPT-2841GX4X5 v8</div>
+            <div class="equipo-sace">Smart WiFi 6</div>
+          </div>
+          <span class="equipo-tipo wifi6">WiFi 6</span>
+        </div>
+        <div class="equipo-item">
+          <div class="equipo-img">⚡</div>
+          <div class="equipo-info">
+            <div class="equipo-nombre">RTF8316VW</div>
+            <div class="equipo-sace">Router Movistar</div>
+          </div>
+          <span class="equipo-tipo wifi7">WiFi 7</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEEDBACK (comentarios enviados desde la barra superior) -->
+    <div class="panel">
+      <div class="panel-hdr">
+        <span class="panel-icon">💬</span>
+        <span class="panel-title">Feedback</span>
+
+      </div>
+      <div class="panel-body">
+        <p class="feedback-empty" id="feedback-empty">Aún no hay comentarios. Usa «Deja tu comentario» arriba.</p>
+        <div class="feedback-list" id="feedback-list" aria-live="polite"></div>
+      </div>
+    </div>
+
+  </aside>
+
+</div><!-- /layout -->
+
+<div class="modal-backdrop" id="modal-feedback-backdrop" role="presentation" aria-hidden="true">
+  <div class="modal-fb" id="modal-feedback" role="dialog" aria-modal="true" aria-labelledby="modal-feedback-title">
+    <div class="modal-fb-hdr">
+      <span class="panel-icon" aria-hidden="true">✉️</span>
+      <span class="modal-fb-title" id="modal-feedback-title">Deja tu comentario</span>
+    </div>
+    <form class="modal-fb-body" id="form-feedback" novalidate>
+      <div>
+        <label class="modal-fb-label" for="fb-name">Nombre</label>
+        <input type="text" class="modal-fb-input" id="fb-name" name="name" maxlength="80" required autocomplete="name" placeholder="Tu nombre o iniciales">
+      </div>
+      <div>
+        <label class="modal-fb-label" for="fb-text">Comentario</label>
+        <textarea class="modal-fb-text" id="fb-text" name="text" maxlength="500" required placeholder="Sugerencia, incidencia de la herramienta…"></textarea>
+        <div class="modal-fb-meta">
+          <span id="fb-err" class="error" role="alert"></span>
+          <span id="fb-count">0 / 500</span>
+        </div>
+      </div>
+    </form>
+    <div class="modal-fb-actions">
+      <button type="button" class="modal-fb-btn" id="fb-cancel">Cancelar</button>
+      <button type="submit" class="modal-fb-btn modal-fb-btn--primary" form="form-feedback">Enviar</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/core/utils.js"></script>
+<script src="js/flows/index.js"></script>
+</body>
+</html>
